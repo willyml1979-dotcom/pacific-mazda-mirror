@@ -1,6 +1,6 @@
 {
   "dealership": "Pacific Mazda",
-  "generated_at": "2026-11-18T22:11:58",
+  "generated_at": "2026-12-10T19:21:54",
   "vehicle_count": 297,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -171,14 +171,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/441d07e9877d.html",
       "condition": "new",
       "price": 38034.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA6T0116519",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/fecab536eb18.html",
-      "condition": "new",
-      "price": 44284.0,
       "price_currency": "CAD"
     },
     {
@@ -446,14 +438,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-90 Mild Hybrid GT",
-      "vin": "JM3KKDHD6T1395020",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/d298d0443fed.html",
-      "condition": "new",
-      "price": 56495.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-90 Plug-In Hybrid GS-L",
       "vin": "JM3KKCHA3T1394651",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/5d7fd8fc3bf6.html",
@@ -483,14 +467,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/a00c381959f7.html",
       "condition": "new",
       "price": 62145.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GX",
-      "vin": "JM3KMAHA2T0159677",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/2a6834d27903.html",
-      "condition": "new",
-      "price": 37634.0,
       "price_currency": "CAD"
     },
     {
@@ -587,14 +563,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/43fde1cbfa85.html",
       "condition": "new",
       "price": 58845.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GS",
-      "vin": "3MVDMBCLXTM210533",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/de3302232e23.html",
-      "condition": "new",
-      "price": 34736.0,
       "price_currency": "CAD"
     },
     {
@@ -742,14 +710,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMDHA1T0167030",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/63acf28f5729.html",
-      "condition": "new",
-      "price": 48584.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-90 Plug-In Hybrid GT",
       "vin": "JM3KKDHA6T1400481",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/065c01a7745b.html",
@@ -782,6 +742,14 @@
       "price_currency": "CAD"
     },
     {
+      "name": "Mazda2026 CX-70 Plug-In Hybrid Signature",
+      "vin": "JM3KJEHA3T1211747",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/1af3201ce970.html",
+      "condition": "new",
+      "price": 68095.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "Mazda2026 CX-90 Mild Hybrid GT-P",
       "vin": "JM3KKDHC3T1407020",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/938d82244370.html",
@@ -801,14 +769,6 @@
       "name": "Mazda2026 CX-90 Plug-In Hybrid GT",
       "vin": "JM3KKDHA0T1400461",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/bacbd51e3311.html",
-      "condition": "new",
-      "price": 62545.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-90 Plug-In Hybrid GT",
-      "vin": "JM3KKDHA5T1401041",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/b80ebb05d189.html",
       "condition": "new",
       "price": 62545.0,
       "price_currency": "CAD"
@@ -947,14 +907,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/a70dc9d2d18b.html",
       "condition": "new",
       "price": 69845.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA2T0187250",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/0525d1a85a42.html",
-      "condition": "new",
-      "price": 45784.0,
       "price_currency": "CAD"
     },
     {
@@ -1102,14 +1054,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMCHA9T0212323",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/6b7846e7a44f.html",
-      "condition": "new",
-      "price": 43964.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-30 GS Kuro",
       "vin": "3MVDMBCL2TM229206",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/a3378f31399b.html",
@@ -1163,14 +1107,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/e2725ea66506.html",
       "condition": "new",
       "price": 41364.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GS Kuro",
-      "vin": "3MVDMBCL7TM227936",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/a4747e7c0f12.html",
-      "condition": "new",
-      "price": 36936.0,
       "price_currency": "CAD"
     },
     {
@@ -1246,14 +1182,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDL7TM231869",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/336ff887e921.html",
-      "condition": "new",
-      "price": 40936.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-30 GS",
       "vin": "3MVDMBCL9TM227940",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/b7de12b7f499.html",
@@ -1291,14 +1219,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/4445ef94498b.html",
       "condition": "new",
       "price": 43586.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GS",
-      "vin": "3MVDMBCL4TM235914",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/c2b24b13c147.html",
-      "condition": "new",
-      "price": 34436.0,
       "price_currency": "CAD"
     },
     {
@@ -1395,14 +1315,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/17c61d5c1f69.html",
       "condition": "new",
       "price": 46364.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-70 Mild Hybrid GT-P",
-      "vin": "JM3KJDHC6T1216114",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/9b085cf05b61.html",
-      "condition": "new",
-      "price": 58595.0,
       "price_currency": "CAD"
     },
     {
@@ -1575,14 +1487,6 @@
     },
     {
       "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMDHA4T0224160",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/6388f76c153d.html",
-      "condition": "new",
-      "price": 48964.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
       "vin": "JM3KMCHA1T0227074",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/8fde3262eac6.html",
       "condition": "new",
@@ -1631,14 +1535,6 @@
     },
     {
       "name": "Mazda2026 CX-5 GT",
-      "vin": "JM3KMDHA3T0224716",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/3c3ef3aa0bea.html",
-      "condition": "new",
-      "price": 48964.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GT",
       "vin": "JM3KMCHA2T0238276",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/af104615d593.html",
       "condition": "new",
@@ -1649,14 +1545,6 @@
       "name": "Mazda2026 CX-5 GX",
       "vin": "JM3KMAHA0T0237843",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/7eceb6f7c964.html",
-      "condition": "new",
-      "price": 38214.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-5 GX",
-      "vin": "JM3KMAHA3T0236508",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/7285281fed0c.html",
       "condition": "new",
       "price": 38214.0,
       "price_currency": "CAD"
@@ -1790,30 +1678,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-70 Mild Hybrid GT-P",
-      "vin": "JM3KJDHC4T1218640",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/f223e64ece7d.html",
-      "condition": "new",
-      "price": 58995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-70 Plug-In Hybrid GS-SC",
-      "vin": "JM3KJBHF6T1353178",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/f970f901798a.html",
-      "condition": "new",
-      "price": 49794.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GT",
-      "vin": "3MVDMBDLXTM247158",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/5a2c81759a9a.html",
-      "condition": "new",
-      "price": 40986.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2027 CX-5 GT",
       "vin": "JM3KMCHAXV0244619",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/cdd2f9bbf9ab.html",
@@ -1846,19 +1710,19 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GS Kuro",
-      "vin": "3MVDMBCL9TM249582",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/6f37e146ef13.html",
-      "condition": "new",
-      "price": 36936.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2027 CX-5 GX",
       "vin": "JM3KMAHA6V0244847",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/dd970561f4d4.html",
       "condition": "new",
       "price": 39464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMDHA1V0245308",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/cbe376f9d6d3.html",
+      "condition": "new",
+      "price": 49964.0,
       "price_currency": "CAD"
     },
     {
@@ -1886,14 +1750,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Mazda2026 CX-30 GX",
-      "vin": "3MVDMBBL4TM249992",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/090ecd158b9f.html",
-      "condition": "new",
-      "price": 31536.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Mazda2026 CX-30 GT",
       "vin": "3MVDMBDL9TM249435",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/3cd0da938693.html",
@@ -1915,14 +1771,6 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/dd762d8dda1e.html",
       "condition": "new",
       "price": 36636.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Mazda2026 CX-30 GX",
-      "vin": "3MVDMBBL1TM250033",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/3de0652627c5.html",
-      "condition": "new",
-      "price": 31936.0,
       "price_currency": "CAD"
     },
     {
@@ -2003,6 +1851,198 @@
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/998d587faf04.html",
       "condition": "new",
       "price": 42914.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-70 Plug-In Hybrid GT",
+      "vin": "JM3KJDHA9T1218759",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/4be8dfa490b1.html",
+      "condition": "new",
+      "price": 61545.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-70 Plug-In Hybrid GS-SC",
+      "vin": "JM3KJBHFXT1353264",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/d97ae8ee4069.html",
+      "condition": "new",
+      "price": 50194.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMCHA3V0262718",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/8e8958b9579a.html",
+      "condition": "new",
+      "price": 47164.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GT",
+      "vin": "3MVDMBDL0TM251283",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/bffa31f635c0.html",
+      "condition": "new",
+      "price": 40486.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GT Turbo",
+      "vin": "3MVDMBDY2TM252771",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/c2d4dda5eb37.html",
+      "condition": "new",
+      "price": 42586.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMCHA5V0270285",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/c016f74eeb48.html",
+      "condition": "new",
+      "price": 45564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMDHA9V0268593",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/70576f49f9ce.html",
+      "condition": "new",
+      "price": 49964.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHA9V0266458",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/3b116bbd127c.html",
+      "condition": "new",
+      "price": 42564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GT",
+      "vin": "3MVDMBDL7TM254505",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/838a1e00f137.html",
+      "condition": "new",
+      "price": 40736.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-90 Plug-In Hybrid GS",
+      "vin": "JM3KKBHA5T1424873",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/69c72d056d1b.html",
+      "condition": "new",
+      "price": 50794.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHA7V0272172",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/2f0d8810e249.html",
+      "condition": "new",
+      "price": 39064.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GS",
+      "vin": "JM3KMBHA1V0266731",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/6b2b8fbd277e.html",
+      "condition": "new",
+      "price": 42464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GX",
+      "vin": "3MVDMBBL5TM256658",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/1e9105f1bf3d.html",
+      "condition": "new",
+      "price": 31536.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GX",
+      "vin": "JM3KMAHA1V0274385",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/ceee0c35b283.html",
+      "condition": "new",
+      "price": 39564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS",
+      "vin": "3MVDMBCL9TM256869",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/9f4f087f8fe9.html",
+      "condition": "new",
+      "price": 34836.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS",
+      "vin": "3MVDMBCL1TM257417",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/062cf8a2eda2.html",
+      "condition": "new",
+      "price": 34436.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GT",
+      "vin": "3MVDMBDL4TM257555",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/0d64d9c471a9.html",
+      "condition": "new",
+      "price": 40186.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMCHA0V0277399",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/07eb92041e30.html",
+      "condition": "new",
+      "price": 47564.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GS",
+      "vin": "3MVDMBCL3TM257418",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/46ce2729af26.html",
+      "condition": "new",
+      "price": 34436.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMDHA2V0277670",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/5a49bd679a64.html",
+      "condition": "new",
+      "price": 49914.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GX",
+      "vin": "3MVDMBBL5TM257163",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/fb4b3c5d1eaa.html",
+      "condition": "new",
+      "price": 31536.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMDHA9V0277410",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/7696a6fc2af9.html",
+      "condition": "new",
+      "price": 49964.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2027 CX-5 GT",
+      "vin": "JM3KMCHA2V0275654",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/6253738a7870.html",
+      "condition": "new",
+      "price": 45664.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda2026 CX-30 GT",
+      "vin": "3MVDMBDL2TM257702",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/29d9f3c24dda.html",
+      "condition": "new",
+      "price": 40836.0,
       "price_currency": "CAD"
     },
     {
@@ -2281,39 +2321,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda3 GX",
-      "vin": "3MZBPABL5TM511445",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/c5d07f2d06c3.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GX",
-      "condition": "new",
-      "price": 27851.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 GS",
-      "vin": "3MZBPACL8TM511485",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/b6c903e8f799.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GS",
-      "condition": "new",
-      "price": 30251.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 Sport GS",
-      "vin": "JM1BPBLL0T1891573",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/679fdeab86e4.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GS",
-      "condition": "new",
-      "price": 35296.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda3 Sport GT",
       "vin": "JM1BPBML7T1893464",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/4ad66fd7941a.html",
@@ -2337,17 +2344,6 @@
     },
     {
       "name": "2026 Mazda3 GS",
-      "vin": "3MZBPACL3TM515248",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/673475313cf9.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GS",
-      "condition": "new",
-      "price": 32451.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 GS",
       "vin": "3MZBPACL6TM515468",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/fbaef324c02c.html",
       "year": 2026,
@@ -2366,17 +2362,6 @@
       "model": "GS",
       "condition": "new",
       "price": 30251.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 Sport GT",
-      "vin": "JM1BPAML9T1900148",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/978c2d9a9f10.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GT",
-      "condition": "new",
-      "price": 37296.0,
       "price_currency": "CAD"
     },
     {
@@ -2424,17 +2409,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Mazda3 GX",
-      "vin": "3MZBPABL5TM516824",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/e57e577df235.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "GX",
-      "condition": "new",
-      "price": 27851.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Mazda3 GT Turbo",
       "vin": "3MZBPBDY9TM516484",
       "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/4683e25d4f6e.html",
@@ -2454,17 +2428,6 @@
       "model": "Sport GT",
       "condition": "new",
       "price": 36896.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Mazda3 Sport GS",
-      "vin": "JM1BPALL5T1905297",
-      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/9b88973de5ce.html",
-      "year": 2026,
-      "make": "Mazda3",
-      "model": "Sport GS",
-      "condition": "new",
-      "price": 33396.0,
       "price_currency": "CAD"
     },
     {
@@ -2520,6 +2483,28 @@
       "model": "GT",
       "condition": "new",
       "price": 38151.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda3 Sport GS",
+      "vin": "JM1BPALL5V1917503",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/e850d3647363.html",
+      "year": 2027,
+      "make": "Mazda3",
+      "model": "Sport GS",
+      "condition": "new",
+      "price": 32196.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Mazda3 GX",
+      "vin": "JM1BPABLXV1920415",
+      "url": "https://willyml1979-dotcom.github.io/pacific-mazda-mirror/new/d204f204f9d1.html",
+      "year": 2027,
+      "make": "Mazda3",
+      "model": "GX",
+      "condition": "new",
+      "price": 28351.0,
       "price_currency": "CAD"
     }
   ]
